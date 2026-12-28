@@ -25,6 +25,13 @@
 dingdang-cs-playbook/
 ├── README.md                      # 你在这里
 ├── docs/
+│   ├── index.html                  # Pages 站点首页（dofollow 外链）
+│   ├── scenarios.html             # 场景框架网页版
+│   ├── platforms.html             # 平台清单网页版
+│   ├── sop.html                   # SOP 网页版
+│   ├── qa.html                    # 质检表网页版
+│   ├── style.css                  # Pages 站点样式
+│   ├── robots.txt / sitemap.xml   # Pages 站点索引文件
 │   ├── 01-十大场景话术框架.md      # 10 个高频场景，每场景含信号/结构/骨架/禁忌/质检
 │   ├── 02-八平台日常自查清单.md    # 千牛/拼多多/抖音/京东/闲鱼/微信小店/快手/小红书
 │   ├── 03-新客服第一周SOP.md       # Day1~Day7 的具体动作与验收标准
@@ -34,6 +41,16 @@ dingdang-cs-playbook/
 │   └── scenarios.json             # 10 场景元数据（结构化，可被程序读取）
 └── LICENSE                        # MIT
 ```
+
+---
+
+## 在线阅读版（GitHub Pages）
+
+不想用编辑器？直接浏览器打开：
+
+**https://lijing8-lgtm.github.io/dingdang-cs-playbook/**
+
+在线版含首页 + 场景框架 + 平台清单 + SOP + 质检表共 5 页，底部每页都带配套工具入口。
 
 ---
 
