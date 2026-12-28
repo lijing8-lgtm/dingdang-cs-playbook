@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lijing8-lgtm.github.io/dingdang-cs-playbook/sitemap.xml
